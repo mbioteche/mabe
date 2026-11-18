@@ -2,6 +2,9 @@
 	"name": "mabe-website",
 	"version": "1.2.0",
 	"private": true,
+	"engines": {
+		"node": "26.x"
+	},
 	"scripts": {
 		"build": "next build",
 		"build:analyze": "cross-env ANALYZE=true npm run build",
