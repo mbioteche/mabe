@@ -17,6 +17,8 @@
 		"prepare": "husky install",
 		"start": "next start",
 		"cms-typegen": "contentful-typescript-codegen --output src/@types/generated/contentful.d.ts",
+		"contentful:slug-guard": "node scripts/enforceContentfulSlugGuard.js",
+		"contentful:slug-guard:apply": "node scripts/enforceContentfulSlugGuard.js --apply",
 		"changeset": "changeset",
 		"ctg": "cf-content-types-generator"
 	},

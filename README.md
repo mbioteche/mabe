@@ -35,3 +35,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/import?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Contentful slug guard
+
+To prevent invalid slugs from being saved on Contentful models used by dynamic routes (`events`, `news`, `galleryAlbum`), this repo includes a management script.
+
+Allowed slug format:
+
+- letters (`A-Z`, `a-z`)
+- numbers (`0-9`)
+- hyphen (`-`)
+- example: `My-Event-2026`
+
+Run dry-run (no changes):
+
+```bash
+pnpm contentful:slug-guard
+```
+
+Apply and publish model validations in Contentful:
+
+```bash
+pnpm contentful:slug-guard:apply
+```
+
+The script uses the existing environment variables:
+
+- `NEXT_CONTENTFUL_SPACE_ID`
+- `NEXT_CONTENTFUL_ENVIRONMENT`
+- `CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN`
