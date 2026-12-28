@@ -15,34 +15,40 @@ import type { TypeFooterLinkGroupSkeleton } from "./TypeFooterLinkGroup";
  */
 export interface TypeNewFooterFields {
 	/**
-	 * Field type definition for field 'textLinks' (textLinks)
-	 * @name textLinks
+	 * Field type definition for field 'title' (title)
+	 * @name title
 	 * @localized false
 	 */
-	title?: EntryFieldTypes.Symbol;
+	title: EntryFieldTypes.Symbol;
 	/**
-	 * Field type definition for field 'links' (links)
-	 * @name links
+	 * Field type definition for field 'linkGroups' (linkGroups)
+	 * @name linkGroups
 	 * @localized false
 	 */
-	linkGroups?: EntryFieldTypes.Array<
+	linkGroups: EntryFieldTypes.Array<
 		EntryFieldTypes.EntryLink<TypeFooterLinkGroupSkeleton>
 	>;
 }
 
 /**
- * Entry skeleton type definition for content type 'partners' (Partners)
+ * Entry skeleton type definition for content type 'newFooter' (NewFooter)
  * @name TypeNewFooterSkeleton
  * @type {TypeNewFooterSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:19:04.527Z
+ * @version 19
  */
 export type TypeNewFooterSkeleton = EntrySkeletonType<
 	TypeNewFooterFields,
 	"newFooter"
 >;
 /**
- * Entry type definition for content type 'partners' (Partners)
+ * Entry type definition for content type 'newFooter' (NewFooter)
  * @name TypeNewFooter
  * @type {TypeNewFooter}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:19:04.527Z
+ * @version 19
  */
 export type TypeNewFooter<
 	Modifiers extends ChainModifiers,

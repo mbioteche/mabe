@@ -39,7 +39,7 @@ export interface TypeGalleryAlbumFields {
  * @type {TypeGalleryAlbumSkeleton}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T12:22:07.224Z
- * @version 9
+ * @version 13
  */
 export type TypeGalleryAlbumSkeleton = EntrySkeletonType<
 	TypeGalleryAlbumFields,
@@ -51,7 +51,7 @@ export type TypeGalleryAlbumSkeleton = EntrySkeletonType<
  * @type {TypeGalleryAlbum}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T12:22:07.224Z
- * @version 9
+ * @version 13
  */
 export type TypeGalleryAlbum<
 	Modifiers extends ChainModifiers,

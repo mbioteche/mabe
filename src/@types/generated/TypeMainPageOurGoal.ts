@@ -24,22 +24,28 @@ export interface TypeMainPageOurGoalFields {
 	 * @name image
 	 * @localized false
 	 */
-	image?: EntryFieldTypes.AssetLink;
+	image: EntryFieldTypes.AssetLink;
 }
 
 /**
- * Entry skeleton type definition for content type 'partners' (Partners)
+ * Entry skeleton type definition for content type 'mainPageOurGoal' (MainPageOurGoal)
  * @name TypeMainPageOurGoalSkeleton
  * @type {TypeMainPageOurGoalSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T15:57:29.149Z
+ * @version 1
  */
 export type TypeMainPageOurGoalSkeleton = EntrySkeletonType<
 	TypeMainPageOurGoalFields,
 	"mainPageOurGoal"
 >;
 /**
- * Entry type definition for content type 'partners' (Partners)
+ * Entry type definition for content type 'mainPageOurGoal' (MainPageOurGoal)
  * @name TypeMainPageOurGoal
  * @type {TypeMainPageOurGoal}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T15:57:29.149Z
+ * @version 1
  */
 export type TypeMainPageOurGoal<
 	Modifiers extends ChainModifiers,

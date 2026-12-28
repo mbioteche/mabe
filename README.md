@@ -64,3 +64,11 @@ The script uses the existing environment variables:
 - `NEXT_CONTENTFUL_SPACE_ID`
 - `NEXT_CONTENTFUL_ENVIRONMENT`
 - `CONTENTFUL_MANAGEMENT_API_ACCESS_TOKEN`
+
+## Contentful type generation
+
+Run `pnpm cms-typegen` to generate Contentful.js v10 types in
+`src/@types/generated`. The command uses the same environment variables listed
+above; the access token must be a Contentful Management API token. Existing
+files in the output directory are preserved, so remove obsolete generated types
+manually when content models are deleted.

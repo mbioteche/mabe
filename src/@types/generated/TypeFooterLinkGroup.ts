@@ -16,12 +16,6 @@ import type { TypeFooterTextLinkModelSkeleton } from "./TypeFooterTextLinkModel"
  */
 export interface TypeFooterLinkGroupFields {
 	/**
-	 * Field type definition for field 'title' (title)
-	 * @name title
-	 * @localized false
-	 */
-	title?: EntryFieldTypes.Symbol;
-	/**
 	 * Field type definition for field 'textLinks' (textLinks)
 	 * @name textLinks
 	 * @localized false
@@ -32,26 +26,38 @@ export interface TypeFooterLinkGroupFields {
 	 * @name links
 	 * @localized false
 	 */
-	links?: EntryFieldTypes.Array<
+	links: EntryFieldTypes.Array<
 		EntryFieldTypes.EntryLink<
 			TypeFooterIconModelSkeleton | TypeFooterTextLinkModelSkeleton
 		>
 	>;
+	/**
+	 * Field type definition for field 'title' (title)
+	 * @name title
+	 * @localized false
+	 */
+	title: EntryFieldTypes.Symbol;
 }
 
 /**
- * Entry skeleton type definition for content type 'partners' (Partners)
+ * Entry skeleton type definition for content type 'footerLinkGroup' (FooterLinkGroup)
  * @name TypeFooterLinkGroupSkeleton
  * @type {TypeFooterLinkGroupSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:50:09.318Z
+ * @version 7
  */
 export type TypeFooterLinkGroupSkeleton = EntrySkeletonType<
 	TypeFooterLinkGroupFields,
 	"footerLinkGroup"
 >;
 /**
- * Entry type definition for content type 'partners' (Partners)
+ * Entry type definition for content type 'footerLinkGroup' (FooterLinkGroup)
  * @name TypeFooterLinkGroup
  * @type {TypeFooterLinkGroup}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:50:09.318Z
+ * @version 7
  */
 export type TypeFooterLinkGroup<
 	Modifiers extends ChainModifiers,

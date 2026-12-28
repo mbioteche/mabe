@@ -64,7 +64,7 @@ export interface TypeNewsFields {
  * @type {TypeNewsSkeleton}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T11:53:58.543Z
- * @version 29
+ * @version 33
  */
 export type TypeNewsSkeleton = EntrySkeletonType<TypeNewsFields, "news">;
 /**
@@ -73,7 +73,7 @@ export type TypeNewsSkeleton = EntrySkeletonType<TypeNewsFields, "news">;
  * @type {TypeNews}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T11:53:58.543Z
- * @version 29
+ * @version 33
  */
 export type TypeNews<
 	Modifiers extends ChainModifiers,

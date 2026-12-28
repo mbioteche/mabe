@@ -14,24 +14,6 @@ import type {
  */
 export interface TypeMainPageEventFields {
 	/**
-	 * Field type definition for field 'title' (title)
-	 * @name title
-	 * @localized false
-	 */
-	title: EntryFieldTypes.Symbol;
-	/**
-	 * Field type definition for field 'location' (location)
-	 * @name location
-	 * @localized false
-	 */
-	location: EntryFieldTypes.Symbol;
-	/**
-	 * Field type definition for field 'image' (image)
-	 * @name image
-	 * @localized false
-	 */
-	image: EntryFieldTypes.AssetLink;
-	/**
 	 * Field type definition for field 'startDate' (startDate)
 	 * @name startDate
 	 * @localized false
@@ -44,26 +26,50 @@ export interface TypeMainPageEventFields {
 	 */
 	endDate?: EntryFieldTypes.Date;
 	/**
-	 * Field type definition for field 'slug' (slug)
-	 * @name slug
+	 * Field type definition for field 'image' (image)
+	 * @name image
+	 * @localized false
+	 */
+	image: EntryFieldTypes.AssetLink;
+	/**
+	 * Field type definition for field 'title' (title)
+	 * @name title
+	 * @localized false
+	 */
+	title: EntryFieldTypes.Symbol;
+	/**
+	 * Field type definition for field 'location' (location)
+	 * @name location
+	 * @localized false
+	 */
+	location: EntryFieldTypes.Symbol;
+	/**
+	 * Field type definition for field 'link' (link)
+	 * @name link
 	 * @localized false
 	 */
 	link: EntryFieldTypes.Text;
 }
 
 /**
- * Entry skeleton type definition for content type 'events' (Events)
+ * Entry skeleton type definition for content type 'mainPageEvent' (MainPageEvent)
  * @name TypeMainPageEventSkeleton
  * @type {TypeMainPageEventSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T16:03:44.742Z
+ * @version 1
  */
 export type TypeMainPageEventSkeleton = EntrySkeletonType<
 	TypeMainPageEventFields,
 	"mainPageEvent"
 >;
 /**
- * Entry type definition for content type 'events' (Events)
+ * Entry type definition for content type 'mainPageEvent' (MainPageEvent)
  * @name TypeMainPageEvent
  * @type {TypeMainPageEvent}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T16:03:44.742Z
+ * @version 1
  */
 export type TypeMainPageEvent<
 	Modifiers extends ChainModifiers,

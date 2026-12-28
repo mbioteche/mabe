@@ -19,7 +19,7 @@
 		"lint:typescript": "tsc",
 		"prepare": "husky install",
 		"start": "next start",
-		"cms-typegen": "contentful-typescript-codegen --output src/@types/generated/contentful.d.ts",
+		"cms-typegen": "node scripts/generateContentfulTypes.js",
 		"contentful:slug-guard": "node scripts/enforceContentfulSlugGuard.js",
 		"contentful:slug-guard:apply": "node scripts/enforceContentfulSlugGuard.js --apply",
 		"changeset": "changeset",

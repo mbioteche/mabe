@@ -61,11 +61,11 @@ export interface TypeEventsFields {
 	 * @localized false
 	 */
 	slug: EntryFieldTypes.Symbol;
-
 	/**
 	 * Field type definition for field 'iframeUrl' (iframeUrl)
 	 * @name iframeUrl
 	 * @localized false
+	 * @summary Amennyiben egy eseményhez beillesztésre kerül, egy URL, akkor az esemény aloldalán egy iframe segítségével beágyazásra kerül a kiválasztott oldal.
 	 */
 	iframeUrl?: EntryFieldTypes.Symbol;
 }
@@ -76,7 +76,7 @@ export interface TypeEventsFields {
  * @type {TypeEventsSkeleton}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T12:04:24.735Z
- * @version 33
+ * @version 41
  */
 export type TypeEventsSkeleton = EntrySkeletonType<TypeEventsFields, "events">;
 /**
@@ -85,7 +85,7 @@ export type TypeEventsSkeleton = EntrySkeletonType<TypeEventsFields, "events">;
  * @type {TypeEvents}
  * @author 0omBNdldEqScZYP3IQWkFT
  * @since 2021-09-26T12:04:24.735Z
- * @version 33
+ * @version 41
  */
 export type TypeEvents<
 	Modifiers extends ChainModifiers,

@@ -26,7 +26,7 @@ export interface TypeMainPageFields {
 	 * @name subTitle
 	 * @localized false
 	 */
-	subTitle: EntryFieldTypes.Symbol;
+	subTitle: EntryFieldTypes.Text;
 	/**
 	 * Field type definition for field 'ourGoalsTitle' (ourGoalsTitle)
 	 * @name ourGoalsTitle
@@ -34,8 +34,8 @@ export interface TypeMainPageFields {
 	 */
 	ourGoalsTitle: EntryFieldTypes.Symbol;
 	/**
-	 * Field type definition for field 'ourGouls' (ourGouls)
-	 * @name ourGouls
+	 * Field type definition for field 'ourGouls' (ourGoals)
+	 * @name ourGoals
 	 * @localized false
 	 */
 	ourGouls: EntryFieldTypes.Array<
@@ -59,24 +59,35 @@ export interface TypeMainPageFields {
 	 * @localized false
 	 */
 	incomingEventsTitle: EntryFieldTypes.Symbol;
+	/**
+	 * Field type definition for field 'incomingEvents' (incomingEvents)
+	 * @name incomingEvents
+	 * @localized false
+	 */
 	incomingEvents: EntryFieldTypes.Array<
 		EntryFieldTypes.EntryLink<TypeMainPageEventSkeleton>
 	>;
 }
 
 /**
- * Entry skeleton type definition for content type 'events' (Events)
+ * Entry skeleton type definition for content type 'mainPage' (MainPage)
  * @name TypeMainPageSkeleton
  * @type {TypeMainPageSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T15:55:21.367Z
+ * @version 15
  */
 export type TypeMainPageSkeleton = EntrySkeletonType<
 	TypeMainPageFields,
 	"mainPage"
 >;
 /**
- * Entry type definition for content type 'events' (Events)
+ * Entry type definition for content type 'mainPage' (MainPage)
  * @name TypeMainPage
  * @type {TypeMainPage}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-19T15:55:21.367Z
+ * @version 15
  */
 export type TypeMainPage<
 	Modifiers extends ChainModifiers,

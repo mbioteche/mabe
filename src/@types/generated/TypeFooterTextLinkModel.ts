@@ -24,22 +24,28 @@ export interface TypeFooterTextLinkModelFields {
 	 * @name link
 	 * @localized false
 	 */
-	link?: EntryFieldTypes.Text;
+	link: EntryFieldTypes.Text;
 }
 
 /**
- * Entry skeleton type definition for content type 'partners' (Partners)
+ * Entry skeleton type definition for content type 'footerTextLinkModel' (FooterTextLinkModel)
  * @name TypeFooterTextLinkModelSkeleton
  * @type {TypeFooterTextLinkModelSkeleton}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:25:08.294Z
+ * @version 1
  */
 export type TypeFooterTextLinkModelSkeleton = EntrySkeletonType<
 	TypeFooterTextLinkModelFields,
 	"footerTextLinkModel"
 >;
 /**
- * Entry type definition for content type 'partners' (Partners)
+ * Entry type definition for content type 'footerTextLinkModel' (FooterTextLinkModel)
  * @name TypeFooterTextLinkModel
  * @type {TypeFooterTextLinkModel}
+ * @author 60eVEYFTrEErIj0EqwgdDG
+ * @since 2025-02-18T19:25:08.294Z
+ * @version 1
  */
 export type TypeFooterTextLinkModel<
 	Modifiers extends ChainModifiers,
