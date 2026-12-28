@@ -1,10 +1,19 @@
 import type { Metadata } from "next";
 
+import { FaqLayout } from "../../components/faq/FaqLayout";
+import { getFaqPage } from "../../utils/contentful";
+
 export const metadata: Metadata = {
 	title: "GYIK | Magyar Biotechnológus-hallgatók Egyesülete",
 };
 
-export default function FaqPage() {
+export default async function FaqPage() {
+	const pageData = await getFaqPage();
+
+	const { groups, furtherQuestions } = pageData;
+
+	console.log("furtherQuestions", furtherQuestions);
+
 	return (
 		<div className="flex flex-col gap-5 md:gap-10">
 			<div className="flex flex-col gap-4">
@@ -15,14 +24,7 @@ export default function FaqPage() {
 					kérdésekre a válaszokat.
 				</h2>
 			</div>
-
-			<div>
-				Placeholder for FAQ content. This section will contain a list of
-				frequently asked questions and their answers, providing valuable
-				information to users seeking guidance about the organization, its
-				events, membership, and community involvement.
-			</div>
-
+			<FaqLayout groups={groups ?? []} />
 			<div>
 				Placeholder for additional FAQ content. This section can include links
 				to relevant resources, contact information for further inquiries, and

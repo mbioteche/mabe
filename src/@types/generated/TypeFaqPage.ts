@@ -16,6 +16,12 @@ import type { TypeFaqQuestionGroupSkeleton } from "./TypeFaqQuestionGroup";
  */
 export interface TypeFaqPageFields {
 	/**
+	 * Field type definition for field 'title' (title)
+	 * @name title
+	 * @localized false
+	 */
+	title: EntryFieldTypes.Symbol;
+	/**
 	 * Field type definition for field 'groups' (groups)
 	 * @name groups
 	 * @localized false
@@ -37,7 +43,7 @@ export interface TypeFaqPageFields {
  * @type {TypeFaqPageSkeleton}
  * @author 60eVEYFTrEErIj0EqwgdDG
  * @since 2026-12-28T12:44:16.251Z
- * @version 1
+ * @version 3
  */
 export type TypeFaqPageSkeleton = EntrySkeletonType<
 	TypeFaqPageFields,
@@ -49,7 +55,7 @@ export type TypeFaqPageSkeleton = EntrySkeletonType<
  * @type {TypeFaqPage}
  * @author 60eVEYFTrEErIj0EqwgdDG
  * @since 2026-12-28T12:44:16.251Z
- * @version 1
+ * @version 3
  */
 export type TypeFaqPage<
 	Modifiers extends ChainModifiers,

@@ -3,6 +3,7 @@ import { createClient } from "contentful";
 import type {
 	TypeDocumentsSkeleton,
 	TypeEventsSkeleton,
+	TypeFaqPageSkeleton,
 	TypeFooterIconModelSkeleton,
 	TypeFooterLinkGroupSkeleton,
 	TypeFooterTextLinkModelSkeleton,
@@ -150,6 +151,15 @@ export const getNewFooter = async () => {
 export const getMainPage = async () => {
 	const ftl = await client.getEntries<TypeMainPageSkeleton>({
 		content_type: "mainPage",
+		include: 10,
+	});
+
+	return ftl.items[0].fields;
+};
+
+export const getFaqPage = async () => {
+	const ftl = await client.getEntries<TypeFaqPageSkeleton>({
+		content_type: "faqPage",
 		include: 10,
 	});
 
