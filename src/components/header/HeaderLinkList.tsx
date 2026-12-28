@@ -11,6 +11,7 @@ export function HeaderLinkList({ onClick }: HeaderLinkListProps) {
 			<HeaderLink text="Kezdőlap" href="/" onClick={onClick} />
 			<HeaderLink text="Csapatunk" href="/csapatunk" onClick={onClick} />
 			<HeaderLink text="Események" href="/esemenyek" onClick={onClick} />
+			<HeaderLink text="GYIK" href="/gyik" onClick={onClick} />
 			<HeaderLink text="Dokumentumok" href="/dokumentumok" onClick={onClick} />
 			<JoinUsButton isHeader link="https://forms.gle/uu4v3S8HJsCEFghc7" />
 		</>

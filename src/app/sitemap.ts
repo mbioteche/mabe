@@ -32,6 +32,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 			url: `https://${DOMAIN}/dokumentumok`,
 		},
 		{
+			url: `https://${DOMAIN}/gyik`,
+		},
+		{
 			url: `https://${DOMAIN}/csatlakozz`,
 		},
 		...events.items.map((e) => {
