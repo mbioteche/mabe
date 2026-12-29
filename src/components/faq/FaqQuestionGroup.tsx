@@ -16,19 +16,23 @@ export function FaqQuestionGroup({
 	}
 
 	return (
-		<div>
-			Question groups
+		<>
 			{questionGroups.map((option, index) => (
 				<div key={index}>
-					<p>{option?.fields?.title}</p>
+					<div className="mb-4">
+						<h3 className="mabe-h4sb mb-1">{option?.fields?.title}</h3>
+						<div className="h-0.5 w-[60px] rounded-sm bg-[#00AB96]" />
+					</div>
 
-					{option?.fields.questions
-						?.filter(Boolean)
-						.map((question, questionIndex) => (
-							<FaqQuestion key={questionIndex} questionData={question} />
-						))}
+					<div className="flex flex-col gap-2">
+						{option?.fields.questions
+							?.filter(Boolean)
+							.map((question, questionIndex) => (
+								<FaqQuestion key={questionIndex} questionData={question} />
+							))}
+					</div>
 				</div>
 			))}
-		</div>
+		</>
 	);
 }

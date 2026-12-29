@@ -4,5 +4,10 @@
 	"editor.codeActionsOnSave": {
 		"source.fixAll.eslint": "explicit"
 	},
+	"editor.quickSuggestions": {
+		"strings": "on"
+	},
+	"tailwindCSS.experimental.configFile": "tailwind.config.js",
+	"tailwindCSS.classFunctions": ["clsx"],
 	"typescript.tsdk": "./node_modules/typescript/lib"
 }

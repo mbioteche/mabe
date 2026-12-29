@@ -34,11 +34,7 @@ export function FaqLayout({
 		<div>
 			<div>
 				<div>
-					<FaqFilterOption
-						title="All"
-						count={allQuestionsCount}
-						isSelected
-					/>
+					<FaqFilterOption title="All" count={allQuestionsCount} isSelected />
 					{filterOptions.map((option, index) => (
 						<FaqFilterOption
 							key={index}
@@ -49,9 +45,11 @@ export function FaqLayout({
 					))}
 				</div>
 			</div>
-			{groups.map((group, index) => (
-				<FaqQuestionGroup key={index} questionGroups={group ? [group] : []} />
-			))}
+			<div className="flex flex-col gap-5 md:gap-8">
+				{groups.map((group, index) => (
+					<FaqQuestionGroup key={index} questionGroups={group ? [group] : []} />
+				))}
+			</div>
 		</div>
 	);
 }
