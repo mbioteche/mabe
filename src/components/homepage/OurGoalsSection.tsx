@@ -59,7 +59,7 @@ export function OurGoalsSection({
 	}
 
 	return (
-		<div className="container-mabe mb-[40px] flex flex-col gap-[30px] lg:mb-[60px]">
+		<div className="container-mabe-xl mb-[40px] flex flex-col gap-[30px] lg:mb-[60px]">
 			<h3 className="mabe-h3b">{title}</h3>
 
 			<div className="hidden grid-cols-2 gap-[30px] lg:grid">

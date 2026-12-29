@@ -14,7 +14,7 @@ export default async function FaqPage() {
 	const { groups, furtherQuestions } = pageData;
 
 	return (
-		<div className="flex flex-col gap-5 lg:gap-10">
+		<div className="mb-4 flex flex-col gap-5 lg:mb-8 lg:gap-10">
 			<div className="flex flex-col gap-4">
 				<h1 className="mabe-h3b">Gyakran ismételt kérdések</h1>
 				<h2 className="mabe-h4">

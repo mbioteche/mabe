@@ -22,8 +22,12 @@ export function FaqFurtherQuestionsLink({
 	const { name, icon, description, link } = linkData.fields;
 
 	return (
-		<Link href={`${link}`}>
-			<div className="relative size-10">
+		<Link
+			href={`${link}`}
+			target="_blank"
+			className="flex h-full items-center gap-2 rounded-xl bg-white px-3 py-2 lg:flex-col lg:px-8 lg:py-4"
+		>
+			<div className="relative size-8 lg:size-10">
 				<Image
 					src={
 						icon?.fields.file
@@ -35,8 +39,12 @@ export function FaqFurtherQuestionsLink({
 					alt={`${name || "Link"} borítóképe`}
 				/>
 			</div>
-			<div>{name}</div>
-			<div>{description}</div>
+			<div>
+				<p className="mabe-h6sb lg:text-center">{name}</p>
+				<p className="mabe-h6 mt-1 hidden text-center lg:block">
+					{description}
+				</p>
+			</div>
 		</Link>
 	);
 }

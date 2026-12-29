@@ -13,7 +13,7 @@ export async function Footer() {
 
 	return (
 		<footer className="w-full bg-[#444] pb-[40px] pt-[30px] sm:pb-[60px] sm:pt-[40px]">
-			<div className="container-mabe">
+			<div className="container-mabe-xl">
 				<div className="flex w-full flex-col items-center justify-between gap-[30px] md:gap-[40px] lg:flex-row xl:gap-[60px]">
 					<div className="h-[60px] w-[159px] lg:h-[80px] lg:w-[212px]">
 						<Image

@@ -48,7 +48,7 @@ export function FaqLayout({ groups }: { groups: (FaqGroup | undefined)[] }) {
 		<div className="flex flex-col items-start gap-5 lg:flex-row lg:gap-10">
 			<div className="flex w-full flex-col gap-2 py-0 lg:min-w-[260px] lg:py-4">
 				<FaqFilterOption
-					title="All"
+					title="Összes kérdés"
 					count={allQuestionsCount}
 					isSelected={activeFilter === null}
 					onSelect={() => setActiveFilter(null)}

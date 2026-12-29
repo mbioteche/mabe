@@ -32,7 +32,11 @@
 /* For small screens (up to 576px) */
 @media (min-width: 576px) {
 	.container-mabe,
-	.container-mabe-sm {
+	.container-mabe-sm,
+	.container-mabe-md,
+	.container-mabe-lg,
+	.container-mabe-xl,
+	.container-mabe-xxl {
 		max-width: 540px;
 	}
 }
@@ -40,8 +44,10 @@
 /* For medium screens (up to 768px) */
 @media (min-width: 768px) {
 	.container-mabe,
-	.container-mabe-sm,
-	.container-mabe-md {
+	.container-mabe-md,
+	.container-mabe-lg,
+	.container-mabe-xl,
+	.container-mabe-xxl {
 		max-width: 720px;
 	}
 }
@@ -49,9 +55,9 @@
 /* For large screens (up to 992px) */
 @media (min-width: 992px) {
 	.container-mabe,
-	.container-mabe-sm,
-	.container-mabe-md,
-	.container-mabe-lg {
+	.container-mabe-lg,
+	.container-mabe-xl,
+	.container-mabe-xxl {
 		max-width: 960px;
 	}
 }
@@ -59,10 +65,8 @@
 /* For extra large screens (up to 1200px) */
 @media (min-width: 1200px) {
 	.container-mabe,
-	.container-mabe-sm,
-	.container-mabe-md,
-	.container-mabe-lg,
-	.container-mabe-xl {
+	.container-mabe-xl,
+	.container-mabe-xxl {
 		max-width: 1140px;
 	}
 }
@@ -70,10 +74,6 @@
 /* For extra extra large screens (min-width: 1400px and above) */
 @media (min-width: 1400px) {
 	.container-mabe,
-	.container-mabe-sm,
-	.container-mabe-md,
-	.container-mabe-lg,
-	.container-mabe-xl,
 	.container-mabe-xxl {
 		max-width: 1320px;
 	}
