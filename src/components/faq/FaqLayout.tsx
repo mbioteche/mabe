@@ -45,14 +45,15 @@ export function FaqLayout({ groups }: { groups: (FaqGroup | undefined)[] }) {
 	}
 
 	return (
-		<div className="flex flex-col gap-5 lg:gap-8">
-			<div className="flex flex-col gap-2">
+		<div className="flex flex-col items-start gap-5 lg:flex-row lg:gap-10">
+			<div className="flex w-full flex-col gap-2 py-0 lg:min-w-[260px] lg:py-4">
 				<FaqFilterOption
 					title="All"
 					count={allQuestionsCount}
 					isSelected={activeFilter === null}
 					onSelect={() => setActiveFilter(null)}
 				/>
+
 				{filterOptions.map((option) => (
 					<FaqFilterOption
 						key={option.value}
@@ -63,9 +64,17 @@ export function FaqLayout({ groups }: { groups: (FaqGroup | undefined)[] }) {
 					/>
 				))}
 			</div>
-			{visibleGroups.map((group) => (
-				<FaqQuestionGroup key={group.sys.id} questionGroups={[group]} />
-			))}
+
+			<div
+				aria-hidden="true"
+				className="hidden min-w-px self-stretch bg-[#CCCCCC] lg:block"
+			/>
+
+			<div className="flex flex-col gap-5 py-4 lg:gap-8">
+				{visibleGroups.map((group) => (
+					<FaqQuestionGroup key={group.sys.id} questionGroups={[group]} />
+				))}
+			</div>
 		</div>
 	);
 }
