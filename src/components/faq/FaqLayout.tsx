@@ -1,6 +1,8 @@
 import type { Entry } from "contentful";
 
 import type { TypeFaqQuestionGroupSkeleton } from "../../@types/generated";
+import { FaqFilterOption } from "./FaqFilterOption";
+import { FaqQuestionGroup } from "./FaqQuestionGroup";
 
 export function FaqLayout({
 	groups,
@@ -20,23 +22,36 @@ export function FaqLayout({
 			return {
 				label: group.fields.filterTitle ?? "",
 				value: group.fields.title ?? "",
+				count: group.fields.questions?.length ?? 0,
 			};
 		});
 
+	const allQuestionsCount = groups.reduce((acc, group) => {
+		return acc + (group?.fields.questions?.length ?? 0);
+	}, 0);
+
 	return (
-		<div className="container-mabe">
+		<div>
 			<div>
-				Filter side
 				<div>
-					All option
+					<FaqFilterOption
+						title="All"
+						count={allQuestionsCount}
+						isSelected
+					/>
 					{filterOptions.map((option, index) => (
-						<div key={index}>
-							<p>{option.label}</p>
-						</div>
+						<FaqFilterOption
+							key={index}
+							title={option.label}
+							count={option.count}
+							isSelected={false}
+						/>
 					))}
 				</div>
 			</div>
-			<div>Questions</div>
+			{groups.map((group, index) => (
+				<FaqQuestionGroup key={index} questionGroups={group ? [group] : []} />
+			))}
 		</div>
 	);
 }
