@@ -25,20 +25,20 @@ export function FaqQuestion({
 	const { question, answer } = questionData.fields;
 
 	return (
-		<div className="w-full rounded-xl border-[1px] border-[#cccccc] px-4 py-3 md:px-6">
+		<div className="w-full rounded-xl border-[1px] border-[#cccccc]">
 			<button
 				type="button"
 				aria-expanded={isOpen}
 				aria-controls={answerId}
 				onClick={() => setIsOpen((open) => !open)}
-				className="flex w-full flex-row items-center justify-between gap-4 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#222222]"
+				className="flex w-full flex-row items-center justify-between gap-4 px-4 py-3 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#222222] lg:px-6"
 			>
 				<span className="mabe-h5sb">{question}</span>
-				<span aria-hidden="true" className="relative size-4 shrink-0 md:size-5">
-					<span className="absolute left-1/2 top-1/2 h-0.5 w-full -translate-x-1/2 -translate-y-1/2 rounded-sm bg-[#555555] md:h-[3px]" />
+				<span aria-hidden="true" className="relative size-4 shrink-0 lg:size-5">
+					<span className="absolute left-1/2 top-1/2 h-0.5 w-full -translate-x-1/2 -translate-y-1/2 rounded-sm bg-[#555555] lg:h-[3px]" />
 					<span
 						className={clsx(
-							"absolute left-1/2 top-1/2 h-0.5 w-full -translate-x-1/2 -translate-y-1/2 rounded-sm bg-[#555555] transition-transform duration-300 motion-reduce:transition-none md:h-[3px]",
+							"absolute left-1/2 top-1/2 h-0.5 w-full -translate-x-1/2 -translate-y-1/2 rounded-sm bg-[#555555] transition-transform duration-300 motion-reduce:transition-none lg:h-[3px]",
 							!isOpen && "rotate-90",
 						)}
 					/>
@@ -48,8 +48,8 @@ export function FaqQuestion({
 				id={answerId}
 				aria-hidden={!isOpen}
 				className={clsx(
-					"transition-[grid-template-rows, margin-top] grid duration-300 motion-reduce:transition-none",
-					isOpen ? "mt-3 grid-rows-[1fr]" : "mt-0 grid-rows-[0fr]",
+					"grid px-4 transition-[grid-template-rows,padding] duration-300 motion-reduce:transition-none lg:px-6",
+					isOpen ? "grid-rows-[1fr] pb-3" : "grid-rows-[0fr] pb-0",
 				)}
 			>
 				<div className="min-h-0 overflow-hidden">
