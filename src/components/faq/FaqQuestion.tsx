@@ -31,7 +31,7 @@ export function FaqQuestion({
 				aria-expanded={isOpen}
 				aria-controls={answerId}
 				onClick={() => setIsOpen((open) => !open)}
-				className="flex w-full flex-row items-center justify-between gap-4 px-4 py-3 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#222222] lg:px-6"
+				className="flex min-h-[44px] w-full flex-row items-center justify-between gap-4 px-4 py-3 text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#222222] lg:min-h-[52px] lg:px-6"
 			>
 				<span className="mabe-h5sb">{question}</span>
 				<span aria-hidden="true" className="relative size-4 shrink-0 lg:size-5">
